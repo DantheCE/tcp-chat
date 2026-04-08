@@ -1,0 +1,9 @@
+# Object files
+*.o
+
+# Compiled binaries
+server
+client
+
+# Core dumps
+core
